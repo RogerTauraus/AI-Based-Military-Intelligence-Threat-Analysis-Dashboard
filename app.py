@@ -1359,36 +1359,38 @@ elif page == "Project Methodology":
     st.header("Project Methodology")
     st.markdown("This dashboard implements a rigorous end-to-end data science pipeline, designed to securely load, sanitize, and analyze the Global Terrorism Database.")
     
-    st.text("""
+    st.markdown("""
+    <div style="font-family: monospace, 'Courier New', Courier; line-height: 1.2; font-size: 14px; white-space: pre; background-color: #1E1E1E; padding: 15px; border-radius: 5px; color: #D4D4D4; overflow-x: auto;">
                  GTD DATASET
                       │
                       ▼
-              DATA VALIDATION
+               DATA VALIDATION
                       │
                       ▼
-              DATA CLEANING
+                DATA CLEANING
                       │
                       ▼
-            FEATURE ENGINEERING
+             FEATURE ENGINEERING
                       │
           ┌───────────┴───────────┐
           ▼                       ▼
-     STATISTICAL              MACHINE
-      ANALYSIS                LEARNING
+     STATISTICAL               MACHINE
+      ANALYSIS                 LEARNING
           │                       │
           │                  ┌────┴────┐
           │                  ▼         ▼
-          │                K-MEANS    PCA
+          │               K-MEANS     PCA
           │                  │
           └──────────┬───────┘
                      ▼
-             INTERACTIVE
-               DASHBOARD
+                INTERACTIVE
+                 DASHBOARD
                      │
           ┌──────────┼──────────┐
           ▼          ▼          ▼
-       TRENDS     GEOGRAPHY   CASUALTIES
-    """)
+       TRENDS    GEOGRAPHY  CASUALTIES
+    </div>
+    """, unsafe_allow_html=True)
     
     st.markdown("""
     ### Pipeline Breakdown
